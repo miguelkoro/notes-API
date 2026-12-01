@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Notes.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b5ff90ce0b072f2910568856843910a1394694de")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d67df4aaa0d0d1be0bcec97acd6375e40030420")]
 [assembly: System.Reflection.AssemblyProductAttribute("Notes.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Notes.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

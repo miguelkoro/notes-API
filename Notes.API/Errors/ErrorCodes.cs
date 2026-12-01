@@ -6,6 +6,7 @@ public static class ErrorCodes
     public const string TitleTooLong = "TITLE_TOO_LONG"; //Titulo demasiado largo
     public const string ContentTooLong = "CONTENT_TOO_LONG"; //Contenido demasiado largo
     public const string NoteNotFound = "NOTE_NOT_FOUND"; //Nota no encontrada
+    public const string UserIdRequired = "USER_ID_REQUIRED";
 
     //Authentication errors
     public const string InvalidEmail = "AUTH_001";

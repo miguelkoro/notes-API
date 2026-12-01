@@ -30,6 +30,7 @@ public class NotesController : ControllerBase
     public async Task<IActionResult> Create(CreateNoteRequest request)
     { 
         var note = await _createNote.ExecuteAsync(
+            request.UserId,
             request.Title,
             request.Content);
 

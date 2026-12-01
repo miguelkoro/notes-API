@@ -1,5 +1,6 @@
 namespace Notes.Domain.Entities;
 
+
 //Creo la clase Note que representa una nota en el dominio de la aplicación.
 //El titulo sera obligatorio con un maximo de 150 caracteres
 //El contenido no sera obligatorio y tendra un maximo de 1500 caracteres
@@ -13,6 +14,10 @@ public class Note
 
     public DateTime CreatedAt { get; private set; }
 
+    public int UserId { get; private set; }
+
+    public User User { get; private set; } = null!;
+
     // Creo dos constructores, uno vacío y otro que reciba los parámetros necesarios para crear una nota.
     private Note()
     {  
@@ -20,7 +25,7 @@ public class Note
 
     //Este constructor es el que se utilizará para crear una nueva nota, 
     // asegurando que se cumplan las validaciones establecidas para el título y el contenido. 
-    public Note(string title, string? content)
+    public Note(int userId, string title, string? content)
     {
 
         //Añado validaciones para asegurar que el título y el contenido cumplan con los requisitos establecidos.
@@ -39,6 +44,7 @@ public class Note
             throw new ArgumentException("El contenido no puede exceder los 1500 caracteres.", nameof(content));
         }
 
+        UserId = userId;
         Title = title;
         Content = content;
         CreatedAt = DateTime.UtcNow; // Asigno la fecha y hora actual en formato UTC al crear una nueva nota.

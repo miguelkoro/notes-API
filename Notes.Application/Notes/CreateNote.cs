@@ -12,9 +12,9 @@ public class CreateNote
         _noteRepository = noteRepository;
     }
 
-    public async Task<Note> ExecuteAsync(string title, string content)
+    public async Task<Note> ExecuteAsync(int userId, string title, string content)
     {
-        var note = new Note(title, content);
+        var note = new Note(userId, title, content);
 
         await _noteRepository.AddAsync(note);
 
